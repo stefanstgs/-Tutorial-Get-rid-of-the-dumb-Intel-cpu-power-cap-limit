@@ -41,6 +41,9 @@ A: Yes, if done properly. By a lot.
 Q: What will then be the limit of the cpu?
 A: If done correctly only thermal will be your enemy
 
+Q: Does this have virus?
+A: A while after having modded with ru.efi my windows calendar turned in mandarin. Not joking. Use at your own risk.
+
 Q: Can I steal this and post it as if it were my own?
 A: Fuck you!! I would prefer you do not that. 
 
